@@ -1,0 +1,42 @@
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Data ----
+# Allow the Kaggle heart.csv dataset for reproducibility.
+data/*.csv
+!data/sample_rows.csv
+!data/heart.csv
+
+# ---- Generated artifacts ----
+build/
+
+# ---- Model files ----
+*.pkl
+*.joblib
+!models/vita_heart_model.joblib
+
+# ---- Secrets ----
+.env
+.env.*
+.streamlit/secrets.toml
+
+# ---- OS / editors ----
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# ---- Course material ----
+GroupProject.pdf
+gp.txt
