@@ -1,1 +1,0 @@
-"""VITA demo application package."""
